@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roval Group - Car Rental & Driver Hire Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-text">RG</span>
+                <span class="logo-text">ROVAL<span class="logo-accent">GROUP</span></span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#fleet">Our Fleet</a></li>
+                    <li><a href="#drivers">Drivers</a></li>
+                    <li><a href="#request">Request</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Car Rental & Professional Driver Services</h1>
+            <p>Experience comfort, reliability, and professionalism with Royal Group. We provide vehicles and professional drivers for all occasions and budgets.</p>
+            <a href="#request" class="btn">Request a Service</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We offer a wide range of vehicles and driver services to meet all your transportation needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Economy Car Rental</h3>
+                        <p>Affordable and fuel-efficient cars for everyday use. Perfect for city driving and short trips.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Premium Car Rental</h3>
+                        <p>Luxury vehicles for business meetings, special occasions, or when you want to travel in style.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-suv"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>SUV & Family Vehicles</h3>
+                        <p>Spacious vehicles perfect for family trips, group travel, or when you need extra cargo space.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Commercial Vehicles</h3>
+                        <p>Vans and trucks available for business use, moving, or transporting goods.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Driver Hire Services</h3>
+                        <p>Professional drivers for all license categories. Hourly, daily, or long-term arrangements available.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Airport Transfers</h3>
+                        <p>Reliable airport pickup and drop-off services with flight monitoring for timely service.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Vehicle Fleet</h2>
+                <p>Choose from our diverse fleet of well-maintained vehicles for every need and budget.</p>
+            </div>
+            <div class="fleet-filters">
+                <button class="filter-btn active" data-filter="all">All Vehicles</button>
+                <button class="filter-btn" data-filter="economy">Economy</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+                <button class="filter-btn" data-filter="suv">SUV & Family</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+            </div>
+            <div class="fleet-grid">
+                <div class="car-card" data-category="economy">
+                    <div class="car-img">
+                        <img src="https://imgs.search.brave.com/GyWid3XGu22OvtniAXsnLdiT9iif-PM2NbOXZlsHDyg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzE0LzkzLzExLzI4/LzM2MF9GXzE0OTMx/MTI4MjZfWldaN1N2/NVpsSHVjdmV4dk92/Q1dSQnNuNzBUMDVq/ZEYuanBn" alt="Toyota Yaris">
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota pruis</h3>
+                        <p class="car-price">rwf 35,000/day</p>
+                        <p>Compact and fuel-efficient perfect for city driving.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>5 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>hybrid</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card" data-category="premium">
+                    <div class="car-img">
+                        <img src="https://imgs.search.brave.com/lgEgo9pe5eIkmUnEOSENflrZRYNhTVEv3Lq88oGAksw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yZW50/YWRyaXZlcnJ3YW5k/YS5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMDcvbWVy/Y2VkZXMtcndhbmRh/LTEwMjR4NTc0Lmpw/Zw" alt="Mercedes-Benz">
+                    </div>
+                    <div class="car-details">
+                        <h3>Mercedes-Benz E-Class</h3>
+                        <p class="car-price">rwf 80,000/day</p>
+                        <p>Luxury sedan with advanced technology and comfort.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>5 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>15km/L</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card" data-category="suv">
+                    <div class="car-img">
+                        <img src="https://cloud.leparking.fr/2023/06/12/01/07/toyota-land-cruiser-2020-toyota-land-cruiser-vxr-5-7-full-option-dubizzle_8821968536.jpg" alt="Range Rover">
+                    </div>
+                    <div class="car-details">
+                        <h3>TOYOTA Land cruiser V8 </h3>
+                        <p class="car-price">rwf 100,000/day</p>
+                        <p>Luxury SUV with exceptional comfort and capability.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>7 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>10 km/L</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card" data-category="economy">
+                    <div class="car-img">
+                        <img src="https://imgs.search.brave.com/W54wdcImlUXgJ0L-hi6XLa_EKkP-z0fCNDRhxORlMNU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9k/L2QyLzIwMThfSHl1/bmRhaV9TYW50YV9G/ZV9mcm9udF82LjE1/LjE4LmpwZw" alt="Honda Civic">
+                    </div>
+                    <div class="car-details">
+                        <h3>hyundai santa fe</h3>
+                        <p class="car-price">rwf 65,000/day</p>
+                        <p>Reliable and efficient sedan for everyday use.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>5 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>16 km/L</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card" data-category="commercial">
+                    <div class="car-img">
+                        <img src="https://imgs.search.brave.com/1xieViT__SExhH_Hz2aBxPPYtW6HL0GQGXTa18jCUQg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cmVudGNhcnJ3YW5k/YS5jb20vc3RvcmFn/ZS9UaHVtYm5haWwv/MDFKTk5LR1REVFBS/U0RRTkRLRkRCNVNa/V1MuanBn" alt="Toyota Hiace">
+                    </div>
+                    <div class="car-details">
+                        <h3>KIA sorento txl</h3>
+                        <p class="car-price">rwf 70,000/day</p>
+                        <p>Spacious van for group travel or cargo transport.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>7 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>17 km/L</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card" data-category="premium">
+                    <div class="car-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLmOdc00lQO9NIrLG0qVDvmfNpg3UcjmkCfg&s" alt="BMW 7 Series">
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyata Corolla altis</h3>
+                        <p class="car-price">rwf 40,000/day</p>
+                        <p>calm with sophisticated design.</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-user"></i>
+                                <p>5 Passengers</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <p>18 km/L</p>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <p>Automatic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Drivers Section -->
+    <section class="drivers" id="drivers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Driver Hire Services</h2>
+                <p>We provide professional drivers for all license categories and vehicle types.</p>
+            </div>
+            <div class="drivers-grid">
+                <div class="driver-card">
+                    <div class="driver-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="driver-content">
+                        <h3>Category B Drivers</h3>
+                        <p>Drivers licensed for standard passenger vehicles. Perfect for sedans, hatchbacks, and small SUVs.</p>
+                        <p class="driver-price">From $15/hour</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">
+                        <i class="fas fa-id-card-alt"></i>
+                    </div>
+                    <div class="driver-content">
+                        <h3>Category C Drivers</h3>
+                        <p>Licensed for larger vehicles like vans and small trucks. Ideal for commercial and group transport.</p>
+                        <p class="driver-price">From $20/hour</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="driver-content">
+                        <h3>Category D Drivers</h3>
+                        <p>Licensed for buses and large passenger vehicles. Perfect for tour groups and events.</p>
+                        <p class="driver-price">From $25/hour</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="driver-content">
+                        <h3>Executive Drivers</h3>
+                        <p>Professional drivers with extensive experience, trained in customer service and discretion.</p>
+                        <p class="driver-price">From $30/hour</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Request Section -->
+    <section class="request" id="request">
+        <div class="container">
+            <div class="section-title">
+                <h2>Request a Service</h2>
+                <p>Get in touch with us for car rental or driver services.</p>
+            </div>
+            <div class="form-container">
+                <form id="serviceRequestForm">
+                    <div class="form-group">
+                        <label for="serviceType">Service Type</label>
+                        <select id="serviceType" class="form-control" required>
+                            <option value="">Select a Service</option>
+                            <option value="car-rental">Car Rental</option>
+                            <option value="driver-hire">Driver Hire</option>
+                            <option value="both">Car Rental with Driver</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Your Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vehicleType">Preferred Vehicle Type (if applicable)</label>
+                        <select id="vehicleType" class="form-control">
+                            <option value="">Select Vehicle Type</option>
+                            <option value="economy">Economy Car</option>
+                            <option value="premium">Premium Car</option>
+                            <option value="suv">SUV/Family Vehicle</option>
+                            <option value="commercial">Commercial Vehicle</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="driverCategory">Driver License Category Needed (if applicable)</label>
+                        <select id="driverCategory" class="form-control">
+                            <option value="">Select Driver Category</option>
+                            <option value="B">Category B (Standard Vehicles)</option>
+                            <option value="C">Category C (Vans/Trucks)</option>
+                            <option value="D">Category D (Buses)</option>
+                            <option value="executive">Executive Driver</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control" placeholder="Please provide details about your request (dates, duration, specific requirements)" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Roval Group</h3>
+                    <p>PROFESSIONALISM AND TRUST</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p>+250 790 666 459</p>
+                                <p>078 152 6617</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p><a href="mailto:rovalgroup1@gmail.com">rovalgroup1@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div>
+                                <p><a href="https://www.instagram.com/rovalgroup_?igsh=YzczMzQzdmtnOXlz">@rovalgroup_</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#fleet">Our Fleet</a></li>
+                        <li><a href="#drivers">Drivers</a></li>
+                        <li><a href="#request">Request a Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Operating Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 10:00 PM</p>
+                    <p>Saturday: 9:00 AM - 8:00 PM</p>
+                    <p>Sunday: 10:00 AM - 6:00 PM</p>
+                    <p>24/7 Emergency Service Available</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Roval Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
